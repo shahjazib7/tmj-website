@@ -53,6 +53,12 @@ p{margin:0}a{color:inherit}
 .links a{text-decoration:none;color:var(--mute);padding:8px 0}.links a:hover{color:var(--blue)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @media(max-width:880px){.links{order:3;width:100%;margin:0;gap:2px 20px}.nav .btn{margin-left:auto}}
+.menu{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);align-items:center;justify-content:center;cursor:pointer;color:var(--ink);padding:0}
+.menu svg{width:22px;height:22px}
+@media(max-width:760px){.nav .wrap{column-gap:10px}.menu{display:inline-flex}.nav .btn{margin-left:auto;min-height:44px;padding:0 16px;font-size:14px}.links{display:none;flex-direction:column;gap:0;font-size:17px}.links a{padding:14px 2px;border-top:1px solid var(--line)}.nav.open .links{display:flex}}
+*{-webkit-tap-highlight-color:transparent}
+a.wa{right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom))}
+footer a{white-space:nowrap}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="TMJ Technologies home">
@@ -60,6 +66,7 @@ p{margin:0}a{color:inherit}
   </a>
   <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#demo">Automation</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
   <a class="btn p" href="#contact">Start a project</a>
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
 
 <style>
@@ -225,7 +232,7 @@ p{margin:0}a{color:inherit}
 .case dt{font-weight:600}.case dd{margin:0;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{font-size:13px;padding:4px 11px;border-radius:7px;background:var(--panel);white-space:nowrap;color:var(--mute);font-weight:500}
-@media(max-width:840px){.cases{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.cases{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="work"><div class="wrap">
   <div class="head"><span class="tag">Our work</span><h2>Projects we have built</h2><p>Real projects across AI, custom software and business websites, each built to solve a specific problem.</p></div>
@@ -522,6 +529,9 @@ const qa=[
 document.getElementById('qa').innerHTML=qa.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 document.getElementById('yr').textContent=new Date().getFullYear();
+const nav=document.querySelector('.nav'),mb=document.querySelector('.menu');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
 
 const f=document.getElementById('brief'),msg=document.getElementById('msg');
 const v=id=>document.getElementById(id).value.trim();
