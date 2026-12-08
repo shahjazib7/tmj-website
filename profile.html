@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Company Profile | TMJ Technologies</title>
+<meta name="description" content="Company profile of TMJ Technologies: websites, custom software and AI automation from Srinagar, Kashmir.">
+<meta name="color-scheme" content="light only">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 306 108'%3E%3Cpath d='M0 0H80V20H51V100H29V20H0ZM90 0H112L147 40L182 0H204V82L186 100H182V38L147 78L112 38V100H90ZM276 0H298V62Q298 100 260 100H198L218 80H260Q276 80 276 62Z' fill='%232a2318'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a2318;--mute:#6b6152;--gold:#9a7440;--gold2:#c9a46a;--line:#e6dccb;--panel:#fbf8f3}
+*{box-sizing:border-box}html,body{background:#f3efe8!important;margin:0}
+body{font:400 15px/1.6 Inter,system-ui,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:var(--gold);text-decoration:none}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar .in{max-width:860px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar a.b{font-weight:600;font-size:15px}
+.dl{font:600 15px Inter;border:0;border-radius:10px;padding:11px 18px;color:#fff;background:linear-gradient(135deg,#b8915a,#8a6634);cursor:pointer}
+.page{width:min(860px,100% - 24px);margin:24px auto;background:#fff;border:1px solid var(--line);border-radius:6px;padding:clamp(28px,6vw,64px);box-shadow:0 20px 50px -35px rgba(42,35,24,.45)}
+.mk{width:150px;color:var(--ink)}.lg{display:inline-flex;flex-direction:column;align-items:center}
+.lg small{font:600 11px Inter;letter-spacing:.44em;margin-top:6px}
+.cover{min-height:min(1050px,92vh);display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(120% 80% at 100% 0,#f6ecda 0,#fff 60%)}
+.cover h1{font:700 clamp(38px,7vw,64px)/1.08 "Playfair Display",serif;margin:0 0 18px}
+.cover h1 em{font-style:normal;color:var(--gold)}
+.cover p.lead{font-size:clamp(16px,2.4vw,19px);color:var(--mute);max-width:560px;margin:0}
+.rule{height:2px;width:72px;background:linear-gradient(90deg,var(--gold2),var(--gold));margin:28px 0}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-top:22px;font-size:14px}
+.meta b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+h2{font:700 30px/1.2 "Playfair Display",serif;margin:0 0 6px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.sec{margin-top:44px}.sec:first-child{margin-top:0}
+.intro{color:#4a4236;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--panel);break-inside:avoid}
+.card h3{font:700 17px/1.3 "Playfair Display",serif;margin:0 0 4px}
+.card p{margin:0;color:var(--mute);font-size:14px}
+.card .t{font-size:12px;font-weight:600;color:var(--gold);margin-bottom:4px}
+.card a{font-size:13px;font-weight:600;display:inline-block;margin-top:8px}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.vals div{border-top:2px solid var(--gold2);padding-top:10px}
+.vals b{display:block;font-size:15px}.vals span{font-size:13.5px;color:var(--mute)}
+ol.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+ol.steps li{counter-increment:s;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px;color:var(--mute);break-inside:avoid}
+ol.steps li:before{content:"0" counter(s);display:block;font:700 20px "Playfair Display",serif;color:var(--gold)}
+ol.steps b{display:block;color:var(--ink);font-size:15px;margin:2px 0}
+.founder{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;margin-top:18px}
+.mono{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:700 26px "Playfair Display",serif;color:#fff;background:linear-gradient(135deg,var(--gold2),#7a5a30);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--gold2)}
+.founder h3{font:700 22px "Playfair Display",serif;margin:0}.founder .r{color:var(--gold);font-weight:600;margin-bottom:8px}
+.founder p{margin:0 0 8px;color:#4a4236}
+.contact{margin-top:44px;border-radius:14px;padding:26px 28px;background:#2a2318;color:#f3ead9;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;break-inside:avoid}
+.contact h2{color:#fff}.contact p{margin:4px 0;color:#d9ccb4}.contact a{color:#e3c58f}
+.contact .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
+@media(max-width:700px){.grid,.contact{grid-template-columns:minmax(0,1fr)}.vals{grid-template-columns:repeat(2,minmax(0,1fr))}ol.steps{grid-template-columns:minmax(0,1fr)}.meta{grid-template-columns:minmax(0,1fr)}.founder{grid-template-columns:minmax(0,1fr)}}
+@page{size:A4;margin:0}
+@media print{
+ html,body{background:#fff!important}
+ .bar{display:none}
+ .page{width:auto;margin:0;border:0;border-radius:0;box-shadow:none;padding:16mm 16mm;break-after:page}
+ .page:last-child{break-after:auto}
+ .cover{min-height:265mm}
+ ol.steps{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+ body{font-size:13.5px;line-height:1.5}
+ .page:not(.cover){padding:13mm 15mm}
+ .sec{margin-top:24px}
+ h2{font-size:24px}
+ .intro{font-size:14px}
+ .card{padding:11px 14px}.card p{font-size:12.5px}.card h3{font-size:15.5px}
+ .vals{margin-top:12px}.vals span{font-size:12.5px}
+ ol.steps{margin-top:12px}ol.steps li{padding:10px;font-size:12px}
+ .founder{margin-top:12px}.founder p{font-size:13px}
+ .contact{margin-top:22px;padding:18px 22px}
+}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in"><a class="b" href="/">← Back to website</a><button class="dl" type="button" onclick="window.print()">Download PDF</button></div></div>
+
+<section class="page cover">
+ <div class="lg"><svg class="mk" viewBox="-4 -4 306 108" aria-hidden="true"><path d="M0 0H80V20H51V100H29V20H0ZM90 0H112L147 40L182 0H204V82L186 100H182V38L147 78L112 38V100H90ZM276 0H298V62Q298 100 260 100H198L218 80H260Q276 80 276 62Z" fill="currentColor"/></svg><small>TECHNOLOGIES</small></div>
+ <div>
+  <span class="eyebrow">Company Profile 2026</span>
+  <div class="rule"></div>
+  <h1>Websites, software &amp; <em>AI automation</em> for growing businesses.</h1>
+  <p class="lead">TMJ Technologies designs and builds the websites your customers see and the software your team uses every day, with fixed quotes, direct access to the developer and support long after launch.</p>
+ </div>
+ <div class="meta">
+  <div><b>Founded by</b>Shah Jazib Zaffar</div>
+  <div><b>Based in</b>Srinagar, Jammu &amp; Kashmir, India</div>
+  <div><b>Website</b><a href="https://tmjtech.in">tmjtech.in</a></div>
+ </div>
+</section>
+
+<section class="page">
+ <div class="sec">
+  <span class="eyebrow">Who we are</span>
+  <h2>A technology partner, not just a vendor</h2>
+  <p class="intro">TMJ Technologies is a Srinagar-based studio for web development, custom software and AI automation. We work with shops, exporters, hotels, service businesses and startups that want quality work, honest pricing and someone who picks up the phone. Every project is handled personally by the founder, from the first call to the final handover, and clients anywhere in India can work with us fully online.</p>
+  <div class="vals">
+   <div><b>Direct access</b><span>You talk to the person who builds your project.</span></div>
+   <div><b>Fixed quotes</b><span>Scope and price agreed in writing before work starts.</span></div>
+   <div><b>You own it all</b><span>Code, domain, hosting and data in your name.</span></div>
+   <div><b>Long-term support</b><span>Fixes, updates and new features after launch.</span></div>
+  </div>
+ </div>
+ <div class="sec">
+  <span class="eyebrow">What we do</span>
+  <h2>Services</h2>
+  <div class="grid">
+   <div class="card"><h3>Business websites</h3><p>Fast, mobile-first websites with custom design, domain, hosting, SSL, and Google Business and SEO setup.</p></div>
+   <div class="card"><h3>E-commerce</h3><p>Online stores for retailers and exporters, from WhatsApp ordering to full checkout, payments and order tracking.</p></div>
+   <div class="card"><h3>Custom web applications</h3><p>Booking systems, admin panels, billing, inventory and dashboards built around how your team works.</p></div>
+   <div class="card"><h3>AI &amp; automation</h3><p>Lead and enquiry automation, document and resume screening, chatbots and image classification.</p></div>
+   <div class="card"><h3>UI/UX &amp; branding</h3><p>Logos, brand kits, wireframes, prototypes and social media templates.</p></div>
+   <div class="card"><h3>Maintenance &amp; support</h3><p>Backups, security updates, bug fixes, new features and monthly care plans.</p></div>
+  </div>
+ </div>
+ <div class="sec">
+  <span class="eyebrow">How we work</span>
+  <h2>Our process</h2>
+  <ol class="steps">
+   <li><b>Discovery</b>Your business, goals and budget. Ends with a scope and fixed quote.</li>
+   <li><b>Design</b>Layouts and look agreed on screen first, as a clickable prototype.</li>
+   <li><b>Development</b>Built in stages with a live preview link and weekly updates.</li>
+   <li><b>Launch</b>Tested on every device, then taken live with training and handover.</li>
+   <li><b>Support</b>Improvements as your business grows, with an optional care plan.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="page">
+ <div class="sec">
+  <span class="eyebrow">Selected work</span>
+  <h2>Projects we have built</h2>
+  <div class="grid">
+   <div class="card"><div class="t">AI tool</div><h3>HireSense</h3><p>An AI recruiter assistant that ranks a stack of resumes against a job description in seconds, using semantic matching and showing the evidence behind every score.</p><a href="https://github.com/shahjazib7/hiresense.final">View on GitHub →</a></div>
+   <div class="card"><div class="t">AI chatbot</div><h3>Financial services assistant</h3><p>A self-hosted conversational assistant for a banking context, with session memory that keeps track of the conversation and a built-in lead-capture pipeline.</p><a href="https://github.com/shahjazib7/Chatbot-RagsToRiches">View on GitHub →</a></div>
+   <div class="card"><div class="t">Custom software</div><h3>Velvet Orchard hotel system</h3><p>A Flask web application for a hotel covering room inventory, reservations and daily front-desk operations.</p></div>
+   <div class="card"><div class="t">Business website</div><h3>Hamza Exports</h3><p>A gold-themed responsive website for a Srinagar shawl and pashmina business, built to showcase the collection and drive enquiries.</p></div>
+   <div class="card"><div class="t">AI tool · team project</div><h3>Recycle Right</h3><p>A photo-based waste classifier that applies local recycling rules and improves from user-confirmed feedback.</p></div>
+   <div class="card"><div class="t">Desktop software</div><h3>Inventory management</h3><p>A stock management system to add items and update stock levels, built with a Java Swing interface and a MySQL database.</p><a href="https://github.com/shahjazib7/Inventory-Management">View on GitHub →</a></div>
+  </div>
+ </div>
+ <div class="sec">
+  <span class="eyebrow">Leadership</span>
+  <h2>Founder</h2>
+  <div class="founder">
+   <div class="mono" aria-hidden="true">SJZ</div>
+   <div>
+    <h3>Shah Jazib Zaffar</h3>
+    <div class="r">Founder &amp; Lead Developer</div>
+    <p>Jazib founded TMJ Technologies on a simple belief: every business deserves a technology partner who writes clean code, explains things in plain language and stays accountable long after launch. He works across the full stack, from Python and Flask back ends and databases to responsive front ends and machine learning features, and is studying Computational Intelligence.</p>
+    <p><a href="https://www.linkedin.com/in/shahjazibzaffar">linkedin.com/in/shahjazibzaffar</a> · <a href="https://github.com/shahjazib7">github.com/shahjazib7</a></p>
+   </div>
+  </div>
+ </div>
+ <div class="contact">
+  <div><span class="k">Let's talk</span><h2>Start your project</h2><p>Tell us what you need. You will get a clear, fixed quote within 24 hours.</p></div>
+  <div>
+   <p>New projects: <a href="mailto:info@tmjtech.in">info@tmjtech.in</a></p>
+   <p>Founder: <a href="mailto:jazib.zaffar@tmjtech.in">jazib.zaffar@tmjtech.in</a></p>
+   <p>Support: <a href="mailto:support@tmjtech.in">support@tmjtech.in</a></p>
+   <p>WhatsApp: <a href="https://wa.me/919070669997">+91 90706 69997</a></p>
+   <p>Web: <a href="https://tmjtech.in">tmjtech.in</a> · Srinagar, J&amp;K</p>
+  </div>
+ </div>
+</section>
+</body>
+</html>
