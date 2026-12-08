@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TMJ Technologies</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-30%20-104%20360%20360%22%3E%3Crect%20x%3D%22-30%22%20y%3D%22-104%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2270%22%20fill%3D%22%23151515%22/%3E%3Cpath%20d%3D%22M0%200H80V20H51V100H29V20H0ZM90%200H112L147%2040L182%200H204V82L186%20100H182V38L147%2078L112%2038V100H90ZM276%200H298V62Q298%20100%20260%20100H198L218%2080H260Q276%2080%20276%2062Z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
 <meta name="claude:search" content="Company website for TMJ Technologies, a web development, custom software and AI automation studio. Visitors see services, an interactive automation demo, case studies, the delivery process, the founder, FAQs and a project brief form. White page with faint beige bands and gold accents, serif headings and a dashboard mockup, like a premium software agency or SaaS homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -45,9 +46,9 @@ p{margin:0}a{color:inherit}
 <style>
 .nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:12px 32px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px "Playfair Display",sans-serif;letter-spacing:-.02em}
-.logo svg{width:34px;height:34px;flex:none}
-.logo small{font:500 11px Inter;letter-spacing:.18em!important;text-transform:uppercase;color:var(--blue);display:block;letter-spacing:0;margin-top:-2px}
+.logo{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);line-height:1}
+.logo .mk{width:92px;height:auto;display:block}
+.logo small{font:600 8.4px Inter;letter-spacing:.44em;margin:6px 0 0 .44em;display:block;color:inherit}
 .links{display:flex;gap:4px 28px;flex-wrap:wrap;font-size:15px;margin-left:auto}
 .links a{text-decoration:none;color:var(--mute);padding:8px 0}.links a:hover{color:var(--blue)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px}
@@ -55,8 +56,7 @@ p{margin:0}a{color:inherit}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="TMJ Technologies home">
-    <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a46a"/><stop offset="1" stop-color="#7a5a30"/></linearGradient></defs><rect width="40" height="40" rx="10" fill="url(#lg)"/><path d="M10 13h13M16.5 13v15" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M23 28V18l4.5 5 4.5-5v10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/></svg>
-    <span>TMJ<small>Technologies</small></span>
+    <svg class="mk" viewBox="-4 -4 306 108" aria-hidden="true"><path d="M0 0H80V20H51V100H29V20H0ZM90 0H112L147 40L182 0H204V82L186 100H182V38L147 78L112 38V100H90ZM276 0H298V62Q298 100 260 100H198L218 80H260Q276 80 276 62Z" fill="currentColor"/></svg><small>TECHNOLOGIES</small>
   </a>
   <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#demo">Automation</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
   <a class="btn p" href="#contact">Start a project</a>
@@ -408,7 +408,7 @@ footer .about-f{max-width:30ch}
 </style>
 <footer><div class="wrap">
   <div class="fgrid">
-    <div><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="url(#lg)"/><path d="M10 13h13M16.5 13v15" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="M23 28V18l4.5 5 4.5-5v10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/></svg><span>TMJ<small>Technologies</small></span></a><p class="about-f">Websites, custom software and AI automation for growing businesses.</p></div>
+    <div><a class="logo" href="#top" style="color:#fff;margin-bottom:16px"><svg class="mk" viewBox="-4 -4 306 108" aria-hidden="true"><path d="M0 0H80V20H51V100H29V20H0ZM90 0H112L147 40L182 0H204V82L186 100H182V38L147 78L112 38V100H90ZM276 0H298V62Q298 100 260 100H198L218 80H260Q276 80 276 62Z" fill="currentColor"/></svg><small>TECHNOLOGIES</small></a><p class="about-f">Websites, custom software and AI automation for growing businesses.</p></div>
     <div><h4>Services</h4><ul><li><a href="#services">Websites</a></li><li><a href="#services">E-commerce</a></li><li><a href="#services">Web applications</a></li><li><a href="#demo">AI &amp; automation</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul></div>
     <div><h4>Connect</h4><ul><li><a href="https://www.linkedin.com/in/shahjazibzaffar">LinkedIn</a></li><li><a href="https://github.com/shahjazib7">GitHub</a></li><li><a href="https://www.instagram.com/tmjtech">Instagram</a></li><li><a href="mailto:info@tmjtech.in">info@tmjtech.in</a></li><li><a href="mailto:support@tmjtech.in">support@tmjtech.in</a></li><li><a href="https://wa.me/919070669997">WhatsApp: +91 90706 69997</a></li></ul></div>
